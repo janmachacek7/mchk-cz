@@ -22,7 +22,7 @@
    Doména = adresa, na které stránka běží (soubor CNAME) a musí se shodovat s vlastností DOMENA v Apps Scriptu.
    Stejný algoritmus má Apps Script (Kod.gs: souborProSlug_, zasifrovat_). */
 /* Adresa implementace Apps Scriptu s přístupem „Kdokoli“ pro statistiky; prázdné = statistiky vypnuté. */
-const STATISTIKY = '{{STATISTIKY_URL}}'.indexOf('{{') === 0 ? '' : '{{STATISTIKY_URL}}';
+const STATISTIKY = 'https://script.google.com/macros/s/AKfycbxlYDgAApMZohkljNTqoQdJ9k30nljb_rh9B093GVOiFuyO-wOXkzZHy4UlSZRGx5hs/exec'.indexOf('{{') === 0 ? '' : 'https://script.google.com/macros/s/AKfycbxlYDgAApMZohkljNTqoQdJ9k30nljb_rh9B093GVOiFuyO-wOXkzZHy4UlSZRGx5hs/exec';
 (async () => {
   const D = location.hostname.toLowerCase();
   const stav = document.getElementById('stav');
